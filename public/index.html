@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azure Palms Resort — Cabana Booking</title>
+  <meta name="description" content="Book your poolside cabana at Azure Palms Resort. Browse our interactive resort map and secure your perfect lounging spot." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-icon">🌴</span>
+        <div>
+          <h1 class="brand-name">Azure Palms Resort</h1>
+          <p class="brand-tagline">Poolside Cabana Booking</p>
+        </div>
+      </div>
+      <div class="header-legend">
+        <span class="legend-item"><img src="assets/cabana.png" class="legend-icon" alt="cabana"/>Cabana</span>
+        <span class="legend-item"><img src="assets/pool.png" class="legend-icon" alt="pool"/>Pool</span>
+        <span class="legend-item"><img src="assets/houseChimney.png" class="legend-icon" alt="chalet"/>Chalet</span>
+        <span class="legend-item legend-available">⬛ Available</span>
+        <span class="legend-item legend-booked">⬛ Booked</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main-content">
+    <section class="map-section">
+      <div class="map-wrapper">
+        <div id="map-status" class="map-status">Loading resort map…</div>
+        <div id="resort-map" class="resort-map" role="grid" aria-label="Resort map"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- BOOKING MODAL -->
+  <div id="booking-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <div id="modal-content">
+        <!-- filled dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
